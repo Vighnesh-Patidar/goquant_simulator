@@ -1,0 +1,49 @@
+# Doxyfile for GoQuant Simulator
+PROJECT_NAME           = "GoQuant Simulator"
+PROJECT_BRIEF          = "A high-performance trading simulator for GoQuant recruitment"
+PROJECT_NUMBER         = "1.0"
+OUTPUT_DIRECTORY       = docs
+INPUT                  = src gui.hpp gui.cpp main.cpp utils/ models/ websocket/ listener/ README.md
+RECURSIVE              = YES
+FILE_PATTERNS          = *.cpp *.hpp *.h *.md
+EXCLUDE                = 
+EXCLUDE_SYMLINKS       = NO
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+EXTRACT_LOCAL_CLASSES  = YES
+EXTRACT_ANON_NSPACES   = YES
+
+QUIET                  = NO
+WARN_IF_UNDOCUMENTED   = YES
+
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+GENERATE_LATEX         = NO
+
+GENERATE_TREEVIEW      = YES
+FULL_PATH_NAMES        = NO
+STRIP_FROM_PATH        = .
+
+# Markdown support
+MARKDOWN_SUPPORT       = YES
+USE_MDFILE_AS_MAINPAGE = README.md
+
+# Source Browser
+SOURCE_BROWSER         = YES
+INLINE_SOURCES         = YES
+REFERENCED_BY_RELATION = YES
+REFERENCES_RELATION    = YES
+VERBATIM_HEADERS       = YES
+
+# Dot / Graphviz (optional but helpful)
+HAVE_DOT               = YES
+DOT_PATH               = /usr/bin/dot
+CALL_GRAPH             = YES
+CALLER_GRAPH           = YES
+DOT_MULTI_TARGETS      = YES
+DOT_CLEANUP            = YES
+
+# Symbols
+SHOW_INCLUDE_FILES     = YES
+GENERATE_DEPRECATEDLIST = YES
